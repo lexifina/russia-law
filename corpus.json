@@ -1,0 +1,17 @@
+{
+ "corpus": "ru/national/acts",
+ "path": "russia/national/acts",
+ "acts": 1,
+ "future_branch": "budushchee",
+ "publisher": "Официальный интернет-портал правовой информации (pravo.gov.ru)",
+ "name": "Russia",
+ "code": "RU",
+ "language": "ru",
+ "coverage": "1 acts, 21 dated versions from 1993-12-12 to 2022-10-05",
+ "history": "in-force",
+ "history_from": "1993-12-12",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Официальный интернет-портал правовой информации (pravo.gov.ru).",
+ "in_force_trailer": "In-force"
+}
