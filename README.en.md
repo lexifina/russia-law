@@ -80,7 +80,7 @@ Each edition of the Constitution is credited to the act the portal names for it:
 
 See [`LICENSE`](LICENSE). Official texts of laws are not objects of copyright in Russia (Civil Code, art. 1259(6)). Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by AI models (Claude Opus 5.5 for the Constitution, GPT-6 for the other acts; see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by AI models (an AI model for the Constitution, GPT-6 for the other acts; see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
